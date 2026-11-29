@@ -5,7 +5,7 @@ cask "bin-man" do
   url "https://github.com/stevenmckinnon/bin-man/releases/download/v#{version}/Bin-Man-#{version}.dmg"
   name "Bin Man"
   desc "Pixel-art hermit crab who finds files you can safely bin"
-  homepage "https://thebinman.app"
+  homepage "https://thebinman.app/"
 
   livecheck do
     url :url
