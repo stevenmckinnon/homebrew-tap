@@ -1,6 +1,6 @@
 cask "bin-man" do
-  version "0.14.1"
-  sha256 "9c7ad72bd3d21c94d7a9333618c8d70c2f6b89efa852f6847a5d9052ae45567e"
+  version "0.14.2"
+  sha256 "546c80a8106e833fbbae5af0530080607fdeddafdb7dfc4ae90a9715677bf3b7"
 
   url "https://github.com/stevenmckinnon/bin-man/releases/download/v#{version}/Bin-Man-#{version}.dmg"
   name "Bin Man"
