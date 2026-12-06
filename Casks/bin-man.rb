@@ -14,7 +14,7 @@ cask "bin-man" do
 
   # Sparkle updates it in place.
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Bin Man.app"
 
