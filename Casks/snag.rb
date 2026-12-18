@@ -1,6 +1,6 @@
 cask "snag" do
-  version "0.4.1"
-  sha256 "41163eac966570c03272f11e5a1c7f9fbdab528888aa7ac7b6141e668c51c9c0"
+  version "0.4.2"
+  sha256 "16cad0d886e9f75e2d772843778c43e47fbd2feada3aad453ff17a2eba3644be"
 
   url "https://github.com/stevenmckinnon/snag/releases/download/v#{version}/Snag-#{version}.dmg"
   name "Snag"
